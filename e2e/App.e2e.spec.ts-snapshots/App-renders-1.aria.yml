@@ -1,0 +1,54 @@
+- treegrid:
+  - rowgroup:
+    - row "№ п\\п":
+      - columnheader "№ п\\п"
+  - rowgroup:
+    - row "Категория Наименование":
+      - columnheader "Категория"
+      - columnheader "Наименование"
+  - rowgroup:
+    - row "1" [expanded]:
+      - gridcell "1"
+    - row "2" [expanded]:
+      - gridcell "2"
+    - row "3" [expanded]:
+      - gridcell "3"
+    - row "4":
+      - gridcell "4"
+    - row "5":
+      - gridcell "5"
+    - row "6":
+      - gridcell "6"
+    - row "7":
+      - gridcell "7"
+    - row "8":
+      - gridcell "8"
+  - rowgroup:
+    - row "Группа Айтем 1" [expanded]:
+      - gridcell "Группа" [expanded]
+      - gridcell "Айтем 1"
+    - row "Группа Айтем 2" [expanded]:
+      - gridcell "Группа" [expanded]
+      - gridcell "Айтем 2"
+    - row "Группа Айтем 4" [expanded]:
+      - gridcell "Группа" [expanded]
+      - gridcell "Айтем 4"
+    - row "Элемент Айтем 7":
+      - gridcell "Элемент"
+      - gridcell "Айтем 7"
+    - row "Элемент Айтем 8":
+      - gridcell "Элемент"
+      - gridcell "Айтем 8"
+    - row "Элемент Айтем 5":
+      - gridcell "Элемент"
+      - gridcell "Айтем 5"
+    - row "Элемент Айтем 6":
+      - gridcell "Элемент"
+      - gridcell "Айтем 6"
+    - row "Элемент Айтем 3":
+      - gridcell "Элемент"
+      - gridcell "Айтем 3"
+  - rowgroup
+  - rowgroup
+  - rowgroup
+  - rowgroup
